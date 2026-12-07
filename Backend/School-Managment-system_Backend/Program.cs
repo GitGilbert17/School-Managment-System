@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using School_Managment_system_Backend.Data;
-using School_Managment_system_Backend.Services;
+using School_Managment_system_Backend.Services.Grado;
 
 
 // 1. Creamos el constructor de la aplicación web (el "builder") que nos permite 

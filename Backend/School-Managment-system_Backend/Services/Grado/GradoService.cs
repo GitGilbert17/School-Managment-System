@@ -3,7 +3,7 @@ using School_Managment_system_Backend.Data;
 using School_Managment_system_Backend.DTOs.Grado;
 using School_Managment_system_Backend.Models;
 
-namespace School_Managment_system_Backend.Services
+namespace School_Managment_system_Backend.Services.Grado
 {
     // Implementa la lógica de negocio y mapeo entre Grado y sus DTOs
     public class GradoService : IGradoService
