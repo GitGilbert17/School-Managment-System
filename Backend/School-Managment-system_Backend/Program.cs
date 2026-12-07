@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using School_Managment_system_Backend.Data;
+using School_Managment_system_Backend.Services;
 
 
 // 1. Creamos el constructor de la aplicación web (el "builder") que nos permite 
@@ -56,3 +57,4 @@ app.MapControllers();
 app.Run();
 
 
+builder.Services.AddScoped<IGradoService,GradoService>();

@@ -1,32 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\estudianteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\estudianteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\calificacionesconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\calificacionesconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\docenteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\docenteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\periodoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\periodoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\materiaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\materiaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|c:\\users\\yaelg\\onedrive\\escritorio\\school-managment-system\\backend\\school-managment-system_backend\\confgurations\\gradoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{750C3913-3EC3-05C4-A4F0-8B7284004CF7}|School-Managment-system_Backend.csproj|solutionrelative:confgurations\\gradoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -34,86 +9,8 @@
       "DocumentGroups": [
         {
           "DockedHeight": 300,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": -1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EstudianteConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\EstudianteConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\EstudianteConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\EstudianteConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\EstudianteConfiguration.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAQwE8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:47:55.066Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CalificacionesConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\CalificacionesConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\CalificacionesConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\CalificacionesConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\CalificacionesConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:47:46.75Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DocenteConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\DocenteConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\DocenteConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\DocenteConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\DocenteConfiguration.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAQwEYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:47:49.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PeriodoConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\PeriodoConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\PeriodoConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\PeriodoConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\PeriodoConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:48:01.916Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MateriaConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\MateriaConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\MateriaConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\MateriaConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\MateriaConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:48:00.834Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GradoConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\GradoConfiguration.cs",
-              "RelativeDocumentMoniker": "Confgurations\\GradoConfiguration.cs",
-              "ToolTip": "C:\\Users\\yaelg\\OneDrive\\Escritorio\\School-managment-system\\Backend\\School-Managment-system_Backend\\Confgurations\\GradoConfiguration.cs",
-              "RelativeToolTip": "Confgurations\\GradoConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T18:47:59.277Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
